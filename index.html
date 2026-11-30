@@ -155,4 +155,27 @@ function openHash(){const id=location.hash.slice(1),t=document.getElementById(id
     }
   }, true);
 })();
-</script></body></html>
+</script><!-- OSINT-DEEPLINK-V1 -->
+<style>article.event{scroll-margin-top:90px}article.event.osint-deeplink-focus{outline:2px solid #d6aa60;outline-offset:4px}</style>
+<script>
+(function(){
+"use strict";
+var timer;
+function reveal(){
+ if(!location.hash)return;
+ var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}
+ var card=document.getElementById(id);
+ if(!card||!card.matches("article.event"))return;
+ document.querySelectorAll("article.event.osint-deeplink-focus").forEach(function(el){el.classList.remove("osint-deeplink-focus");});
+ if(typeof window.jumpToEvent==="function"){try{window.jumpToEvent(id);}catch(e){}}
+ for(var p=card.parentElement;p;p=p.parentElement){if(p.tagName==="DETAILS")p.open=true;}
+ card.querySelectorAll("details").forEach(function(el){el.open=true;});
+ card.classList.add("osint-deeplink-focus");
+ requestAnimationFrame(function(){requestAnimationFrame(function(){card.scrollIntoView({block:"start",behavior:"auto"});});});
+ clearTimeout(timer);timer=setTimeout(function(){card.classList.remove("osint-deeplink-focus");},10000);
+}
+function start(){reveal();window.addEventListener("hashchange",reveal);}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start,{once:true});else start();
+})();
+</script>
+</body></html>

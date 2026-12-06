@@ -4775,6 +4775,684 @@
           "url": "https://veckobrevskartan.github.io/dygnsbrief-20261129/#ev-63"
         }
       ]
+    },
+    {
+      "repo": "dygnsbrief-20261205",
+      "patched": true,
+      "rows": [
+        {
+          "id": "ev-01",
+          "title": "Ny regering presenterar sin försvars- och kriminalpolitik",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-01"
+        },
+        {
+          "id": "ev-02",
+          "title": "Försvarsintresset kan stoppa LKAB:s planerade gruva i Kiruna",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-02"
+        },
+        {
+          "id": "ev-03",
+          "title": "Tele2:s SIM-kort i ryska drönare uppmärksammas i Sverige",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-03"
+        },
+        {
+          "id": "ev-04",
+          "title": "Bodens kommun utreder obehörig åtkomst i socialtjänstens system",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-04"
+        },
+        {
+          "id": "ev-05",
+          "title": "Klimatministerns privata kalender var offentligt åtkomlig",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-05"
+        },
+        {
+          "id": "ev-06",
+          "title": "Hotfull man ledde till stängning av rådhuset i Ystad",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-06"
+        },
+        {
+          "id": "ev-07",
+          "title": "Åtta åtalas i narkotikahärva med koppling till närlivsbutiker",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-07"
+        },
+        {
+          "id": "ev-08",
+          "title": "En gripen efter skadegörelse på polishus i Varberg",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-08"
+        },
+        {
+          "id": "ev-09",
+          "title": "Ytterligare misstänkt i mordutredning i Bagarmossen",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-09"
+        },
+        {
+          "id": "ev-10",
+          "title": "Nationellt test av SE-Alert får ny information inför måndagen",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-10"
+        },
+        {
+          "id": "ev-11",
+          "title": "Försvarsministern deltar i amerikansk försvarskonferens",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-11"
+        },
+        {
+          "id": "ev-12",
+          "title": "Dödlig lastbilsbrand stör trafiken på E4",
+          "date": "2026-12-05",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-12"
+        },
+        {
+          "id": "ev-13",
+          "title": "Skånska företag varnar för konsekvenser av höga elpriser",
+          "date": "2026-12-05",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-13"
+        },
+        {
+          "id": "ev-61",
+          "title": "Polisen förstärker kontrollen i Ystads hamn",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-61"
+        },
+        {
+          "id": "ev-62",
+          "title": "Villafastigheter säkras i polisoperationen Candy",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-62"
+        },
+        {
+          "id": "ev-63",
+          "title": "Man åtalas för misstänkt förberedelse till mord på poliser",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-63"
+        },
+        {
+          "id": "ev-64",
+          "title": "Omfattande sanering efter dieselutsläpp i Stilleryd",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-64"
+        },
+        {
+          "id": "ev-65",
+          "title": "A-plast stoppar produktion vid tre enheter på grund av elpriset",
+          "date": "2026-12-04",
+          "country": "Sverige",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-65"
+        },
+        {
+          "id": "ev-14",
+          "title": "Traficom har upptäckt dataintrång med hjälp av AI-agenter",
+          "date": "2026-12-04",
+          "country": "Finland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-14"
+        },
+        {
+          "id": "ev-15",
+          "title": "Yle spårar Nvidia-komponenter till Ryssland trots sanktioner",
+          "date": "2026-12-05",
+          "country": "Finland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-15"
+        },
+        {
+          "id": "ev-16",
+          "title": "Dansk revision kritiserar tillsynen över samhällskritiska it-system",
+          "date": "2026-12-04",
+          "country": "Danmark",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-16"
+        },
+        {
+          "id": "ev-17",
+          "title": "Danska restauranger varnar för bedrägerier efter misstänkt bokningsintrång",
+          "date": "2026-12-04",
+          "country": "Danmark",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-17"
+        },
+        {
+          "id": "ev-18",
+          "title": "Granskning av privata möten före norskt datacenterbesked",
+          "date": "2026-12-04",
+          "country": "Norge",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-18"
+        },
+        {
+          "id": "ev-19",
+          "title": "Norge begär förklaring efter egyptisk terrorlistning",
+          "date": "2026-12-05",
+          "country": "Norge",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-19"
+        },
+        {
+          "id": "ev-20",
+          "title": "Estland och Tyskland vill fördjupa avskräckningssamarbetet",
+          "date": "2026-12-04",
+          "country": "Estland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-20"
+        },
+        {
+          "id": "ev-21",
+          "title": "Estnisk försvarsledning ser ingen omedelbar ökning av hotet vid östgränsen",
+          "date": "2026-12-04",
+          "country": "Estland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-21"
+        },
+        {
+          "id": "ev-22",
+          "title": "Estlands utrikesminister beskriver tänkbara sjöfartsåtgärder vid ryskt angrepp",
+          "date": "2026-12-04",
+          "country": "Estland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-22"
+        },
+        {
+          "id": "ev-23",
+          "title": "Oppositionen kritiserar planerat stöd till familjer som flyttar från Ryssland",
+          "date": "2026-12-04",
+          "country": "Estland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-23"
+        },
+        {
+          "id": "ev-24",
+          "title": "Åklagare lämnar ärende om otillåten partifinansiering till domstol",
+          "date": "2026-12-04",
+          "country": "Estland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-24"
+        },
+        {
+          "id": "ev-25",
+          "title": "Nato övar samordnade cyberangrepp mot europeiska länder",
+          "date": "2026-12-04",
+          "country": "Estland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-25"
+        },
+        {
+          "id": "ev-66",
+          "title": "Dansk granskning beskriver ungt nätverk bakom bankintrång",
+          "date": "2026-12-05",
+          "country": "Danmark",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-66"
+        },
+        {
+          "id": "ev-67",
+          "title": "Danska statsrevisorer begär granskning av stödet till Ukraina",
+          "date": "2026-12-04",
+          "country": "Danmark",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-67"
+        },
+        {
+          "id": "ev-69",
+          "title": "Nkom aviserar avgift mot Twilio efter missbruk av telefonnummer",
+          "date": "2026-12-04",
+          "country": "Norge",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-69"
+        },
+        {
+          "id": "ev-70",
+          "title": "Finländsk polis dementerar falsk evenemangsuppgift inför självständighetsdagen",
+          "date": "2026-12-04",
+          "country": "Finland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-70"
+        },
+        {
+          "id": "ev-71",
+          "title": "Litauen avvecklar tillfällig militär förstärkning vid gränsen mot Kaliningrad",
+          "date": "2026-12-04",
+          "country": "Litauen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-71"
+        },
+        {
+          "id": "ev-75",
+          "title": "EPPO genomför internationell insats mot misstänkt bränsleskattebedrägeri",
+          "date": "2026-12-04",
+          "country": "Lettland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-75"
+        },
+        {
+          "id": "ev-26",
+          "title": "Pariskonferensen enas om skärpt arbete mot rysk skuggflotta",
+          "date": "2026-12-04",
+          "country": "Frankrike",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-26"
+        },
+        {
+          "id": "ev-27",
+          "title": "Frankrike svarar på ryska påståenden om Kaliningrad",
+          "date": "2026-12-04",
+          "country": "Frankrike",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-27"
+        },
+        {
+          "id": "ev-28",
+          "title": "Sjukhuset i Bordeaux bekräftar att data om nära fyra miljoner personer publicerats",
+          "date": "2026-12-04",
+          "country": "Frankrike",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-28"
+        },
+        {
+          "id": "ev-29",
+          "title": "Känsliga uppgifter läcker från stödverksamhet för våldsutsatta",
+          "date": "2026-12-04",
+          "country": "Nederländerna",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-29"
+        },
+        {
+          "id": "ev-30",
+          "title": "Störningar för presentkort fortsätter över Sinterklaashelgen",
+          "date": "2026-12-04",
+          "country": "Nederländerna",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-30"
+        },
+        {
+          "id": "ev-31",
+          "title": "Polskt folkhälsoinstitut begränsar it-åtkomsten efter incident",
+          "date": "2026-12-04",
+          "country": "Polen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-31"
+        },
+        {
+          "id": "ev-32",
+          "title": "Polen identifierar ryskt spaningsflyg över Östersjön",
+          "date": "2026-12-04",
+          "country": "Polen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-32"
+        },
+        {
+          "id": "ev-33",
+          "title": "Tysk försvarschef betecknar tidigare rysk robotincident i Polen som angrepp",
+          "date": "2026-12-04",
+          "country": "Polen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-33"
+        },
+        {
+          "id": "ev-34",
+          "title": "Polen överväger återöppning för gods och bussar vid belarusiska gränsen",
+          "date": "2026-12-05",
+          "country": "Polen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-34"
+        },
+        {
+          "id": "ev-35",
+          "title": "Tyska inrikesministrar enas om åtgärder mot drönarhot och för skyddsrum",
+          "date": "2026-12-04",
+          "country": "Tyskland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-35"
+        },
+        {
+          "id": "ev-36",
+          "title": "EU:s justitieministrar enas om förhandlingsposition mot vapensmuggling",
+          "date": "2026-12-04",
+          "country": "Europeiska unionen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-36"
+        },
+        {
+          "id": "ev-37",
+          "title": "EU-kommissionen betalar ut 1,79 miljarder euro till Ukrainas försvar",
+          "date": "2026-12-04",
+          "country": "Europeiska unionen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-37"
+        },
+        {
+          "id": "ev-38",
+          "title": "Europol varnar för godsstölder via digitala fraktplattformar",
+          "date": "2026-12-04",
+          "country": "Europeiska unionen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-38"
+        },
+        {
+          "id": "ev-39",
+          "title": "Tolv gripanden offentliggörs i ärende om migrantsmuggling över Engelska kanalen",
+          "date": "2026-12-04",
+          "country": "Europa",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-39"
+        },
+        {
+          "id": "ev-40",
+          "title": "OSSE:s ministermöte avslutas under fortsatt institutionell kris",
+          "date": "2026-12-04",
+          "country": "Schweiz",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-40"
+        },
+        {
+          "id": "ev-41",
+          "title": "Man nekar till åtal om bistånd till iransk underrättelsetjänst",
+          "date": "2026-12-04",
+          "country": "Storbritannien",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-41"
+        },
+        {
+          "id": "ev-42",
+          "title": "Två svenska medborgare frihetsberövade i misstänkt mordplan",
+          "date": "2026-12-04",
+          "country": "Cypern",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-42"
+        },
+        {
+          "id": "ev-72",
+          "title": "Trump lämnar frågan om polsk avvärjning till berörda stater",
+          "date": "2026-12-04",
+          "country": "Polen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-72"
+        },
+        {
+          "id": "ev-73",
+          "title": "Polskt varningslarm hävs efter angrepp nära gränsen",
+          "date": "2026-12-04",
+          "country": "Polen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-73"
+        },
+        {
+          "id": "ev-76",
+          "title": "Nya uppgifter om misstänkta i nederländsk järnvägsutredning",
+          "date": "2026-12-04",
+          "country": "Nederländerna",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-76"
+        },
+        {
+          "id": "ev-77",
+          "title": "Nederländsk polis beskriver återkommande drönarobservationer",
+          "date": "2026-12-04",
+          "country": "Nederländerna",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-77"
+        },
+        {
+          "id": "ev-78",
+          "title": "Utredning pekar på bristande riskbedömning före militärbrand",
+          "date": "2026-12-05",
+          "country": "Nederländerna",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-78"
+        },
+        {
+          "id": "ev-79",
+          "title": "EPPO-ledda tillslag i misstänkt momsbedrägeri med begagnade bilar",
+          "date": "2026-12-04",
+          "country": "Rumänien",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-79"
+        },
+        {
+          "id": "ev-80",
+          "title": "Åtal för misstänkt terrorfinansiering via Gaza Now",
+          "date": "2026-12-04",
+          "country": "Österrike",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-80"
+        },
+        {
+          "id": "ev-81",
+          "title": "AfD inleder uteslutningsförfarande efter uppgifter om Rysslandskontakter",
+          "date": "2026-12-04",
+          "country": "Tyskland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-81"
+        },
+        {
+          "id": "ev-82",
+          "title": "Fransk rättsprocess om misstänkt bedrägeri i politiska kampanjer",
+          "date": "2026-12-04",
+          "country": "Frankrike",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-82"
+        },
+        {
+          "id": "ev-83",
+          "title": "Brittisk domstol kräver förklaring av fastighetsförmögenhet",
+          "date": "2026-12-04",
+          "country": "Storbritannien",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-83"
+        },
+        {
+          "id": "ev-85",
+          "title": "EU-kommissionen föreslår ändrade regler för drivmedelslager",
+          "date": "2026-12-05",
+          "country": "Europeiska unionen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-85"
+        },
+        {
+          "id": "ev-86",
+          "title": "EU överväger exportbegränsningar för strategiska återvinningsmaterial",
+          "date": "2026-12-05",
+          "country": "Europeiska unionen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-86"
+        },
+        {
+          "id": "ev-87",
+          "title": "Nederländerna kritiserar amerikanskt förslag om chipkontroll",
+          "date": "2026-12-04",
+          "country": "Nederländerna",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-87"
+        },
+        {
+          "id": "ev-88",
+          "title": "Europeisk rymdindustri varnar för beroendet av SpaceX",
+          "date": "2026-12-05",
+          "country": "Europeiska unionen",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-88"
+        },
+        {
+          "id": "ev-89",
+          "title": "Storbritannien beskriver utveckling av rymdförsvar",
+          "date": "2026-12-04",
+          "country": "Storbritannien",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-89"
+        },
+        {
+          "id": "ev-90",
+          "title": "Brittiskt kontrakt för fartyg till Ukraina",
+          "date": "2026-12-04",
+          "country": "Storbritannien",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-90"
+        },
+        {
+          "id": "ev-91",
+          "title": "Brittisk upphandling av Ajax-stöd saknar offentlig transparensnotis",
+          "date": "2026-12-04",
+          "country": "Storbritannien",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-91"
+        },
+        {
+          "id": "ev-97",
+          "title": "Kommersiellt spionprogram uppges ha funnits i Apples appbutik",
+          "date": "2026-12-05",
+          "country": "Italien",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-97"
+        },
+        {
+          "id": "ev-43",
+          "title": "Ukraina och Polen uppger att ryskt agent- och sabotagenätverk avslöjats",
+          "date": "2026-12-04",
+          "country": "Ukraina",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-43"
+        },
+        {
+          "id": "ev-44",
+          "title": "Satellitgranskning visar rysk militär utbyggnad i nordväst",
+          "date": "2026-12-04",
+          "country": "Ryssland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-44"
+        },
+        {
+          "id": "ev-45",
+          "title": "Dödlig explosion vid ryskt kärnforskningscentrum i Sarov",
+          "date": "2026-12-04",
+          "country": "Ryssland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-45"
+        },
+        {
+          "id": "ev-46",
+          "title": "EU, E5, Nato och Ukraina uppmanar Ryssland att inleda förhandlingar",
+          "date": "2026-12-04",
+          "country": "Ukraina",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-46"
+        },
+        {
+          "id": "ev-47",
+          "title": "Nya ryska angrepp mot Kiev under natten",
+          "date": "2026-12-05",
+          "country": "Ukraina",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-47"
+        },
+        {
+          "id": "ev-48",
+          "title": "Angrepp mot energi- och transportinfrastruktur i södra Ukraina",
+          "date": "2026-12-05",
+          "country": "Ukraina",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-48"
+        },
+        {
+          "id": "ev-49",
+          "title": "Energianläggning i Dnipropetrovskregionen skadas under natten",
+          "date": "2026-12-05",
+          "country": "Ukraina",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-49"
+        },
+        {
+          "id": "ev-50",
+          "title": "Nya ryska angrepp rapporteras i västra Ukraina",
+          "date": "2026-12-05",
+          "country": "Ukraina",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-50"
+        },
+        {
+          "id": "ev-51",
+          "title": "Ukraina offentliggör uppgifter om angreppet i Temrjuk",
+          "date": "2026-12-04",
+          "country": "Ryssland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-51"
+        },
+        {
+          "id": "ev-52",
+          "title": "Säkerhetsforskare beskriver långvarigt cyberspionage i Ryssland och Belarus",
+          "date": "2026-12-04",
+          "country": "Ryssland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-52"
+        },
+        {
+          "id": "ev-84",
+          "title": "Ryssland förenklar omregistrering av fartyg under rysk flagg",
+          "date": "2026-12-04",
+          "country": "Ryssland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-84"
+        },
+        {
+          "id": "ev-92",
+          "title": "Ryssland föreslår höjd ersättning till nya kontraktssoldater",
+          "date": "2026-12-04",
+          "country": "Ryssland",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-92"
+        },
+        {
+          "id": "ev-53",
+          "title": "Tidigare nationell säkerhetsrådgivare döms till sex månaders fängelse",
+          "date": "2026-12-04",
+          "country": "USA",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-53"
+        },
+        {
+          "id": "ev-54",
+          "title": "Uppgifter om intrång mot amerikanska myndigheter kopplas till Kina",
+          "date": "2026-12-04",
+          "country": "USA",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-54"
+        },
+        {
+          "id": "ev-55",
+          "title": "Texas utreder cyberangrepp mot miljömyndighet",
+          "date": "2026-12-04",
+          "country": "USA",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-55"
+        },
+        {
+          "id": "ev-57",
+          "title": "Amerikanskt militärflygplan går ned i Hormuzområdet",
+          "date": "2026-12-05",
+          "country": "Iran",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-57"
+        },
+        {
+          "id": "ev-58",
+          "title": "Fortsatta militära incidenter påverkar sjöfarten i Hormuz",
+          "date": "2026-12-04",
+          "country": "Iran",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-58"
+        },
+        {
+          "id": "ev-59",
+          "title": "Gisslansituation rapporteras vid gruvprojekt i Pakistan",
+          "date": "2026-12-05",
+          "country": "Pakistan",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-59"
+        },
+        {
+          "id": "ev-60",
+          "title": "Dödlig brand i kinesisk vägtunnel",
+          "date": "2026-12-05",
+          "country": "Kina",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-60"
+        },
+        {
+          "id": "ev-93",
+          "title": "Google aviserar förändrade certifikatkrav i Chrome",
+          "date": "2026-12-04",
+          "country": "Globalt",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-93"
+        },
+        {
+          "id": "ev-94",
+          "title": "Sårbarhet i TeamCity rapporteras utnyttjad",
+          "date": "2026-12-04",
+          "country": "Globalt",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-94"
+        },
+        {
+          "id": "ev-95",
+          "title": "Forskare rapporterar angrepp mot journalsystemet OpenEMR",
+          "date": "2026-12-04",
+          "country": "Globalt",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-95"
+        },
+        {
+          "id": "ev-96",
+          "title": "Acquia varnar kunder för risk att åtkomstuppgifter röjts",
+          "date": "2026-12-04",
+          "country": "USA",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-96"
+        },
+        {
+          "id": "ev-98",
+          "title": "CISA varnar för utnyttjade brister i identitets- och integrationssystem",
+          "date": "2026-12-05",
+          "country": "USA",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-98"
+        },
+        {
+          "id": "ev-99",
+          "title": "Woolworths uppger att kunddata om omkring 14 miljoner personer berörs",
+          "date": "2026-12-04",
+          "country": "Australien",
+          "url": "https://veckobrevskartan.github.io/dygnsbrief-20261205/#ev-99"
+        }
+      ]
     }
   ]
 }
